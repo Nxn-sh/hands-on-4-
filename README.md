@@ -11,6 +11,11 @@ Cinematica/         cinematica.cpp       · compile.sh · lectures/ (3 infograf�
 ```bash
 cd Transformaciones && ./compile.sh transformaciones.cpp && ./raylib_app
 cd ../Cinematica    && ./compile.sh cinematica.cpp       && ./raylib_app
+windows
+g++ transformaciones.cpp -o transf.exe -std=c++17 -lraylib -lopengl32 -lgdi32 -lwinmm
+./transf.exe
+g++ cinematica.cpp -o cinem.exe -std=c++17 -lraylib -lopengl32 -lgdi32 -lwinmm
+./cinem.exe
 ```
 (macOS con `brew install raylib`; Linux con raylib instalado y `pkg-config`.)
 
