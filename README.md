@@ -1,6 +1,6 @@
 # Hands-on 4 · OpenGL/raylib · 3D Transformations & Cinematic
 
-Integrantes: Solo yo jaja, Nancy Yamileth Gonzalez Yañez
+Integrantes:  Nancy Yamileth Gonzalez Yañez
 
 ```
 Transformaciones/   transformaciones.cpp · compile.sh · lectures/ (3 infografías)
