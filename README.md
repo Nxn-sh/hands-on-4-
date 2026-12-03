@@ -12,10 +12,8 @@ Cinematica/         cinematica.cpp       · compile.sh · lectures/ (3 infograf�
 cd Transformaciones && bash compile.sh transformaciones.cpp && ./raylib_app
 cd ../Cinematica    && bash compile.sh cinematica.cpp       && ./raylib_app
 # Windows (MSYS2 UCRT64)
-cd Transformaciones
 g++ transformaciones.cpp -o transf.exe -std=c++17 -lraylib -lopengl32 -lgdi32 -lwinmm
 ./transf.exe
-cd ../Cinematica
 g++ cinematica.cpp -o cinem.exe -std=c++17 -lraylib -lopengl32 -lgdi32 -lwinmm
 ./cinem.exe
 ```
